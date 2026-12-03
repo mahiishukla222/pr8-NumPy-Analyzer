@@ -1,5 +1,6 @@
 # pr8-NumPy-Analyzer
 # watch video--------------
+https://drive.google.com/file/d/1UP5s9AkR9o3tKS99WJpcgKq2S8pOgRa9/view?usp=drive_link
 
 # NumPy Analyzer
 
